@@ -1,0 +1,17 @@
+{
+  "allowed_actions": [
+    "move",
+    "click",
+    "type"
+  ],
+  "allowed_regions": [
+    {
+      "name": "Center of screen",
+      "x": 400,
+      "y": 300,
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "description": "Whitelist configuration for safe actions. Edit this file to customize allowed actions and screen regions."
+}
